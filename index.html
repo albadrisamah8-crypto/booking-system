@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نظام حجز مواعيد مناقشة المشاريع</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header>
+  <p class="university">جامعة الأقصى</p>
+  <p class="student-name">إعداد الطالبة: سماح البدري</p>
+  <h1>نظام حجز مواعيد <span>مناقشة</span> المشاريع النهائية</h1>
+  <p class="subtitle">اختر المساق والمحاضر واليوم والوقت المناسب لمناقشة مشروعك</p>
+
+  <div class="steps">
+    <div class="step active" id="step1"><span class="circle">1</span>المساق</div>
+    <div class="step" id="step2"><span class="circle">2</span>المحاضر</div>
+    <div class="step" id="step3"><span class="circle">3</span>اليوم</div>
+    <div class="step" id="step4"><span class="circle">4</span>الوقت</div>
+    <div class="step" id="step5"><span class="circle">5</span>البيانات</div>
+  </div>
+</header>
+
+  <main>
+    <h2 id="stepTitle">اختر المساق</h2>
+
+    <section id="coursesSection" class="cards"></section>
+    <section id="lecturersSection" class="cards hidden"></section>
+    <section id="daysSection" class="cards hidden"></section>
+    <section id="timesSection" class="cards hidden"></section>
+    <section id="formSection" class="hidden"></section>
+
+    <button id="backBtn" class="hidden">رجوع</button>
+    <p id="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

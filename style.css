@@ -1,0 +1,224 @@
+:root {
+  --green: #5f7d6b;
+  --green-light: #dce8de;
+  --beige: #e8ddc9;
+  --sky: #d7e6ea;
+  --bg: #f7f5ef;
+  --text: #2f3a33;
+  --muted: #7a857d;
+  --red: #b3543f;
+  --red-light: #f6e3dd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 30px 16px;
+}
+
+header {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 30px;
+}
+
+.university {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+
+.student-name {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+h1 span {
+  color: var(--green);
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--beige);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.step.active {
+  color: var(--text);
+  font-weight: bold;
+}
+
+.step.active .circle {
+  background: var(--green);
+  color: white;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#stepTitle {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: white;
+  border: 2px solid var(--green-light);
+  border-radius: 16px;
+  padding: 22px 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: var(--green);
+  transform: translateY(-3px);
+}
+
+.card h3 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+#timesSection .card h3 {
+  direction: ltr;
+}
+
+.card.booked {
+  background: var(--red-light);
+  border-color: var(--red-light);
+  color: var(--red);
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.card.booked:hover {
+  border-color: var(--red-light);
+  transform: none;
+}
+
+.card.booked p {
+  color: var(--red);
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+#backBtn {
+  margin-top: 24px;
+  background: var(--sky);
+  border: none;
+  padding: 10px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#message {
+  margin-top: 18px;
+  font-weight: bold;
+  color: var(--red);
+}
+
+.summary {
+  background: var(--green-light);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 0 auto 18px;
+  max-width: 450px;
+  line-height: 1.9;
+}
+
+#formSection input {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto 12px;
+  padding: 12px;
+  border: 2px solid var(--green-light);
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+#formSection input:focus {
+  outline: none;
+  border-color: var(--green);
+}
+
+.error {
+  display: block;
+  color: var(--red);
+  font-size: 14px;
+  margin: -6px auto 12px;
+  max-width: 450px;
+}
+
+#confirmBtn {
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 12px 40px;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+#confirmBtn:hover {
+  opacity: 0.9;
+}
